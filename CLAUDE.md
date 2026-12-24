@@ -8,7 +8,7 @@ Derleme adımı ve bağımlılık yok. `python3 -m http.server 8000` ile aç, ya
 ## Dosyalar
 - `index.html`: iskelet, alt menü, pencereler (dialog)
 - `style.css`: renk değişkenleri `:root` içinde, `.win` = "sistem penceresi". Zemin siyah, kutular kenarlıksız, ana düğme beyaz; kehribar (`--lamp`) yalnızca veride: yanan gece, XP, seri
-- `img/`: yapay zekâyla üretilmiş görseller. `rank-0..5` (Poyraz, 864×1152), `boss-0..2`, `tower-off/on` (aynı kadraj, üst üste biner), `prog-ev/evd/salon`. `rank-4.jpg` şimdilik `rank-3` kopyası, gerçek görseli bekliyor
+- `img/`: yapay zekâyla üretilmiş görseller. `rank-0..5` (Poyraz, 864×1152), `boss-0..2`, `tower-off/on` (aynı kadraj, üst üste biner), `prog-ev/evd/salon`
 - `art.js`: `hero(rütbe)`, `beast(i)`, `tower(n, başlık)` görsel basar; hareketler ve kas haritası SVG çizimdir: `fig(figür, ekipman, hareketli, sınıf, ana kas)`, `body(renkFn)`, rütbe eşikleri `R`
 - `data.js`: `EX` 114 hareket, `PR` hazır programlar, `MU` kaslar, `EQ` ekipman
 - `app.js`: kurallar (`calc`, `muscles`), kayıt, ekranlar (`V` nesnesi), olaylar
